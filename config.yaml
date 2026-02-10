@@ -79,3 +79,6 @@ instructors:
 profiles:
 
 analytics: carpentries
+
+sandpaper: tobyhodges/sandpaper@citation-page-image-paths
+
